@@ -1,0 +1,5 @@
+# Generated log analysis report
+log-analyzer/error_report.txt
+
+# Generated backup archives
+*.tar.gz
